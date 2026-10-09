@@ -90,35 +90,35 @@ zimI = \relative {
   \clef bass
   \tempo "Presto"
   \relative {
-    r4 a ees' e,,
-    | a ees'' e,, a
-    | ees'' e,, a ees''
-    | e,, a ees'' e,,
-    | a8 e ees''4 e,, a8 e
-    | ees''4 e,, a8 e ees''4
+    r4 a, a' e,
+    | a a' e, a
+    | a' e, a a'
+    | e, a a' e,
+    | a8 e a'4 e, a8 e
+    | a'4 e, a8 e a'4
 
-    | e,, a8 e ees''4 e,,
-    | a8 e ees''4 e,, a8 e
-    | ees''4 e,, a8 e ees''4
-    | e,,4 a8 e ees''4 e,,
-    | a8 e ees''4 e,, a8 e
+    | e, a8 e a'4 e,
+    | a8 e a'4 e, a8 e
+    | a'4 e, a8 e a'4
+    | e,4 a8 e a'4 e,
+    | a8 e a'4 e, a8 e
 
-    | ees''4 e,, a8 e ees''4
-    | e,,4 a ees'' e,,
-    | a4 ees'' e,, a
-    | ees''4 e,, a ees''
-    | e,, a ees'' e,,
-    | a8 e ees''4 e,, a8 e
+    | a'4 e, a8 e a'4
+    | e,4 a a' e,
+    | a4 a' e, a
+    | a'4 e, a a'
+    | e, a a' e,
+    | a8 e a'4 e, a8 e
 
-    | ees''4 e,, a8 e ees''4
-    | e,,4 a8 e ees''4 e,,
-    | a8 e ees''4 e,, a8 e
-    | ees''4 e,, a8 e ees''4
-    | e,,4 a8 e ees''4 e,,
+    | a'4 e, a8 e a'4
+    | e,4 a8 e a'4 e,
+    | a8 e a'4 e, a8 e
+    | a'4 e, a8 e a'4
+    | e,4 a8 e a'4 e,
 
-    | a8 e ees''4 e,, a8 e
-    | ees''4 e,, a8 e ees''4
-    | a,,2 a'4 4
+    | a8 e a'4 e, a8 e
+    | a'4 e, a8 e a'4
+    | a,2 a'4 4
     | ees'4 r r2
     | a,2 4 4
     | ees'4 r r2
@@ -128,7 +128,7 @@ zimI = \relative {
     | ees4 r r2
     | \compressMMRests R1*2
     | R1
-    | ees4 a,,8 e ees''4 e,, \bar "||"
+    | ees4 a,,8 e a'4 e, \bar "||"
   }
 }
 
