@@ -24,18 +24,18 @@ obrienshifting = \relative c' {
   \key c \major
   \hide Staff.TimeSignature
   \cadenzaOn
-   a2-1 \grace { \autoBeamOff bes8-1 b8-1 } c2-1 a2-1 \bar "|"
-  a2-1 \grace { c8-1 } cis2-2 a2-1 \bar "|"
-  a2-1 \grace { \autoBeamOff c!8-1 cis-2 } d2-4 a2-1 \bar "||" \break 
+  a2-1 \grace { \autoBeamOff bes8-\tweak extra-offset #'(0 . 2) -1 b8-\tweak extra-offset #'(0 . 2) -1  } c2-1 a2-1 \bar "|"
+  a2-1 \grace { c8-\tweak extra-offset #'(0 . 2)  -1 } cis2-2 a2-1 \bar "|"
+  a2-1 \grace { \autoBeamOff c!8-\tweak extra-offset #'(0 . 2) -1 cis-\tweak extra-offset #'(0 . 2) -2 } d2-4 a2-1 \bar "||" \break 
   
-  a2-2 \once \omit Accidental c \bar "|"
-  bes-2 c-2  \bar "|"
-  b!-4 c-2 \bar "|"
+  a2-1 \once \omit Accidental c-1 \bar "|"
+  bes-2 c-1  \bar "|"
+  b!-4 c-1 \bar "|"
   c2 r2 \bar "||" \break
   
   a2-1 cis-2 bes-2 \bar "|"
   a2-1 d-4 \bar "|"
-  bes-2 d-4  \bar "|"
+  bes!-2 d-4  \bar "|"
   b!-4 d-4 \bar "|"
   d2 r2 \bar "||" \break
 
