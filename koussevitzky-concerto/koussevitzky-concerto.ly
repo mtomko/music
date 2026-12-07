@@ -269,9 +269,9 @@ mvtII = \relative {
   | \clef treble b16\! (c e8\>~16) d\upbow (c b) c (b a g)
   | \clef bass a16\upbow (g f e) e (f cis d) gis,\!\upbow (a e\downbow f) \break
 
-  | d16\mp\upbow (cis d e) f (g gis a) cis\< (d e f)
-  | \clef treble gis16\! (a d8~8) c (b a)
-  | a16\> (gis d'\upbow b g) f\downbow (d b \clef bass gis f\upbow e d)
+  | d16-2\mp\upbow (cis-1 d-1 e-4) f-1 (g-4 gis-1 a-2) cis-1\< (d-2 e-1 f-2)
+  | \clef treble gis16-1\! (a-2 d8-3~8) c (b a)
+  | a16\> (gis d'-3\upbow b-\mi gis-3) f-\plus\downbow (d-1 b-4\2 \clef bass gis-1 f-4\3\upbow e-4 d-1)
   | cis16\p (e g\< bes \clef tenor cis) e (g bes) 4 \break
 
   | e,,16\mf (g bes cis e) g (bes d) d4
