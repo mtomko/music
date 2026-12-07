@@ -47,7 +47,7 @@ mvtI = \relative {
   | g8-\plus e-4 c-4 (ais-1 \clef bass c) \once \slurDashed  b-2 (g-0) e-1 \break
 
   | b8-1 (e-1) g-0 b-4 \clef tenor dis-2 (e-4) g-\plus b-2
-  | b2 f4-1\1 r4
+  | b2 fis4-1\1 r4
   | \compressMMRests R1*3
   | \time 2/4 R2
   | \time 3/4 R2.
@@ -238,22 +238,22 @@ mvtII = \relative {
 
   \compressMMRests R2.*3
   d'8-1\mf (e-4) g-\plus b-2 (d-1) 8
-  | d (e-2) e (b-1)) b4~
+  | d (e) e (b-1)) b4~
   | 2 g4-3\flageolet
   | fis8-4 (e-1) e4 d-1
-  | r8 e8-4\upbow^\markup { \tiny "U.H." } g-\plus (b-2 d-1) d
+  | r8 e8-4\upbow g-\plus (b-2 d-1) d
   | \once \override Hairpin.to-barline = ##f d8 (e-1)\< e (fis-2) fis (d-1)
   | d4 b2-1\!
-  | r8 e-2\f\downbow e (c-\plus) c (gis-\plus)
+  | r8 e-2\f\downbow e (c-3) c (gis-1)
   | b4-3 a2-1 \break
 
   | r8 c-3\mf\upbow c (a-1) a (e-1)
   | g4-3 fis2-2
   | r8 \once \override Hairpin.to-barline = ##f e\<-1\downbow (fis-4) g-\plus (a-1) b-2 (
   | d4\!) c2-1
-  | r8 gis\f-\plus\downbow a-1 (b-2) c-1 (cis-2)
-  | e4-2 d2-1
-  | r8 e8-2\ff\downbow e (c-\plus) c (gis-\plus)
+  | r8 gis\f-1\downbow a-2 (b-1) c-2 (cis-3)
+  | e4-3 d2-1
+  | r8 e8-2\ff\downbow e (c-3) c (gis-1)
   | b4-3 a2-1 \break
 
   | r8 c\f-3\upbow c (a-1) a (e-1)
@@ -264,25 +264,25 @@ mvtII = \relative {
   | g2.
   | \compressEmptyMeasures R2.*5 \break
 
-  | \clef bass c,16\p (b c d e) d (e f fis g a g)
-  | \clef tenor c16\< (d e f e) f (fis g fis g a g)
-  | \clef treble b16\! (c e8\>~16) d (c b c b a g)
-  | \clef tenor a16 (g f e) e (f cis d) gis,\! (a e f) \break
+  | \clef bass c,16\p (b c d) e (d e f) fis (g a g)
+  | \clef treble c16\<\upbow (d e f) e (f fis g) fis (g a g)
+  | \clef treble b16\! (c e8\>~16) d\upbow (c b) c (b a g)
+  | \clef bass a16\upbow (g f e) e (f cis d) gis,\!\upbow (a e\downbow f) \break
 
-  | d16\mp (cis d e) f (g gis a) cis\< (d e f)
+  | d16\mp\upbow (cis d e) f (g gis a) cis\< (d e f)
   | \clef treble gis16\! (a d8~8) c (b a)
-  | a16\> (gis d' b g) f (d b) \clef tenor gis (f e d)
-  | cis16\p (e g\< bes cis) e (g bes) 4 \break
+  | a16\> (gis d'\upbow b g) f\downbow (d b \clef bass gis f\upbow e d)
+  | cis16\p (e g\< bes \clef tenor cis) e (g bes) 4 \break
 
   | e,,16\mf (g bes cis e) g (bes d) d4
   | e,,16\f\< (gis b d e) \clef treble gis (b d) d4~
   | \tuplet 3/2 { 8\ff d, (d' } \tuplet 3/2 { e) e, (e' } \tuplet 3/2 { f) f, (f'}
   | \tuplet 3/2 { d) d, (d'} \tuplet 3/2 { a) f\> (a } \tuplet 3/2 { f) d (f } \break
 
-  | \clef tenor \tuplet 3/2 { d) a (d } \tuplet 3/2 { a) f (a) } f8 (d~)
+  | \clef bass \tuplet 3/2 { d) a (d } \tuplet 3/2 { a) f (a) } f8 (d~)
   | d2.~\pp
   | 8 e\mf (f) gis (a) cis
-  | e8 (d f2~
+  | \clef tenor e8 (d f2~
   | 8) \tempo "rit." dis (fis2) \break
 
   | \clef treble \tempo "più mosso" g2\mf a4
