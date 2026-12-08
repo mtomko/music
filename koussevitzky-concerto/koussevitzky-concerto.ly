@@ -349,9 +349,9 @@ mvtII = \relative {
 }
 
 \book {
-  %\score {
-  %  \mvtI
-  %}
+  \score {
+    \mvtI
+  }
   \score {
     \mvtII
   }
