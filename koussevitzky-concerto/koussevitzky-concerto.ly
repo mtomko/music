@@ -219,7 +219,7 @@ mvtI = \relative {
   | e2-2 r2
   | \compressMMRests R1*4
   \fine
-
+  \pageBreak
 }
 
 mvtII = \relative {
@@ -236,71 +236,72 @@ mvtII = \relative {
   \set Timing.beamExceptions = #'()
   \set Timing.beatStructure = 1,1,1
 
-  \set Staff.ottavation = "8va"
+  \set Staff.ottavation = \markup { \small "8va" }
 
   \compressMMRests R2.*3
-  d'8-1\mf (e-4) g-\plus b-2 (d-1) 8
+  d'8-1\mf (e-4) g-\plus b-3 (d-1) 8
   | d\downbow (e) e (b-1)) b4~
   | 2 g4-3\flageolet
   | fis8-2 (e-4) e4 d-1
   | r8 e8-4\upbow g-\plus (b-3 d-1) d
-  | \once \override Hairpin.to-barline = ##f d8 (e-1)\< e (fis-2) fis (d-1)
-  | d4 b2-1\!
-  | r8 e-3\f\downbow e (c-3) c (gis-1)
-  | b4-3 a2-1 \break
+  | \once \override Hairpin.to-barline = ##f d8 (e-1)\< e (fis-3) fis (d-1)
+  | d4 b2-1\! \break
 
+  | r8 e-3\f\downbow e (c-3) c (gis-1)
+  | b4-3 a2-1
   | r8 c-3\mf\upbow c (a-1) a (e-1)
   | g4-3 fis2-2
-  | r8 \once \override Hairpin.to-barline = ##f e\<-1\downbow (fis-4) g-\plus (a-1) b-2 (
+  | r8 \once \override Hairpin.to-barline = ##f e\<-1\downbow (fis-4) g-\plus (a-1) b-3 (
   | d4\!) c2-1
-  | r8 gis\f-1\downbow a-2 (b-1) c-2 (cis-3)
-  | e4-3 d2-1
-  | r8 e8-3\ff\downbow e (c-3) c (gis-1)
-  | b4-3 a2-1 \break
+  | r8 gis\mf-1\downbow a-2 (b-1) c-2 (cis-3)
+  | e4-3 d2-1 \break
 
+  | r8 e8-3\f\downbow e (c-3) c (gis-1)
+  | b4-3 a2-1
   | r8 c\f-3\upbow c (a-1) a (e-1)
   | g4 \clef tenor d2-1~
   | 8 b8-4\2 (a-1) g-2 (fis-1 g-2)
-  | fis'4-4\1\> e-4 ees-2\!
-  | d8-1 cis4-4 c4 (fis,8)
-  | g2.
-  | \compressEmptyMeasures R2.*5 \break
+  | fis'4-4 e-4 ees-2
+  | \once \override Hairpin.to-barline = ##t d8-1\> cis4-4 c4 (fis,8)
+  | g2. \break
 
+  | \compressEmptyMeasures  R2.*5\!
   | \clef bass c,16\p (b c d) e (d e f) fis (g a g)
   | \clef treble c16\<\upbow (d e f) e (f fis g) fis (g a g)
   | \clef treble b16\! (c e8\>~16) d\upbow (c b) c (b a g)
-  | \clef bass a16\upbow (g f e) e (f cis d gis,\! a e f) \break
+  | \clef bass a16\upbow (g f e) e (f cis d gis,\! a e f)
+  | d16-2\mp\upbow (cis-1 d-1 e-4 f-1 g-4 gis-1 a-2) cis-1\< (d-2 e-1 f-2) \break
 
-  | d16-2\mp\upbow (cis-1 d-1 e-4 f-1 g-4 gis-1 a-2) cis-1\< (d-2 e-1 f-2)
   | \clef treble gis16-1\!\upbow (a-2 d8-3~8) c (b a)
   | a16\> (gis d'-3 b-\mi gis-3) f-\plus\downbow (d-1 b-4\2 \clef bass gis-1 f-4\3 e-4 d-1)
   | cis16\p\upbow (e g\< bes \clef tenor cis e g bes) 4 \break
 
-  | e,,16\mf\upbow (g bes cis e) g (bes d) d4
+  | e,,16\mf\<\upbow (g bes cis e) g (bes d) \! d4
   | e,,16\f\< (gis b d e) \clef treble gis (b d) d4~
-  | \tuplet 3/2 { 8\ff d, (d' } \tuplet 3/2 { e) e, (e' } \tuplet 3/2 { f) f, (f'}
-  | \tuplet 3/2 { d) d, (d'} \tuplet 3/2 { a) f\> (a } \tuplet 3/2 { f) d (f } \break
+  | \tuplet 3/2 { 8\ff d, (d' } \tuplet 3/2 { e) e, (e' } \tuplet 3/2 { f) f, (f'} \break
 
+  | \tuplet 3/2 { d) d, (d'} \tuplet 3/2 { a) f\> (a } \tuplet 3/2 { f) d (f }
   | \clef bass \tuplet 3/2 { d) a (d } \tuplet 3/2 { a) f (a) } f8 (d~)
-  | d2.\3~\pp
+  | d2.\3~\pp \pageBreak
+
   | 8 e\mf (f) gis (a) cis
   | \clef tenor e8 (d f2~
-  | 8) \tempo "rit." dis (fis2) \break
+  | 8) \tempo \markup { \small "rit." } dis (fis2)
+  | %{\clef treble%} \tempo \markup { \small "a tempo" } g2\mf (a4)
+  | ais2 (b4)
+  | b8 (d,\1) cis (b') a (g) \break
 
-  | \clef treble \tempo "più mosso" g2\mf a4
-  | bes2 b4
-  | b8 (d,\1) cis (b') a (g)
   | fis2.
-  | d'2 f,4
+  | d'2 (f,4)
   | f2 e4~
   | 8 b' ais (b) c d
-  | d2 \tempo "più vivo" c4
-  | c2 ees,4
-  | ees2 d4
-  | \clef bass c2 ees,4
-  | ees2 d4~ \break
+  | d2 c4
+  | \tempo \markup { \small "più vivo" } c2 (ees,4)
+  | ees2\< (d4) \break
 
-  | \tempo "a tempo" d4 e fis
+  | \clef bass c2 (ees,4)
+  | ees2 \tempo \markup { \small "a tempo" } d4\f~
+  | d4 e (fis)
   | a4 (g) e
   | e4 (d) b
   | b2  a4
@@ -308,38 +309,40 @@ mvtII = \relative {
   | 4 r r
   | \compressMMRests R2.*3 \break
 
-  \clef treble d''8-1 (e-4) g-\plus b-2 (d-1) 8
+  | \clef treble d''8-1 (e-4) g-\plus b-3 (d-1) 8
   | d (e-2) e (b-1)) b4~
   | 2 g4-3\flageolet
   | fis8-2 (e-4) e4 d-1
   | r8 e8-4\upbow g-\plus (b-3 d-1) d
-  | \once \override Hairpin.to-barline = ##f d8 (e-1)\< e (fis-2) fis (d-1)
-  | d4 b2-1\!
-  | r8 e-3\f\downbow e (c-\plus) c (gis-\plus)
-  | b4-3 a2-1 \break
+  | \once \override Hairpin.to-barline = ##f d8 (e-1)\< e (fis-3) fis (d-1)
+  | d4 b2-1\! \break
 
+  | r8 e-3\f\downbow e (c-3) c (gis-1)
+  | b4-3 a2-1
   | r8 c-3\upbow c (a-1) a (e-1)
   | g4-3 fis2-2
-  | r8 \once \override Hairpin.to-barline = ##f e\<-1\downbow (fis-4) g-\plus (a-1) b-2 (
+  | r8 \once \override Hairpin.to-barline = ##f e\<-1\downbow (fis-4) g-\plus (a-1) b-3 (
   | d4\!) c2-1
   | r8 gis-\plus\downbow a-1 (b-2) c-2 (cis-3)
-  | e4-3 d2-1
-  | r8 e8-3\ff\downbow e (c-\plus) c (gis-\plus)
-  | b4-3 a2-1 \break
+  | e4-3 d2-1 \break
 
+  | r8 e8-3\ff\downbow e (c-3) c (gis-1)
+  | b4-3 a2-1
   | r8 c-3\mf\upbow c (a-1) a (e-1)
   | g4-3 \clef bass d2~
   | 8 b (a) g (fis) g (
-  | fis'4) e2
+  | fis'4) e2 \break
+
   | \clef treble \ottava #1 \once \override Score.Footnote.annotation-line = ##f \footnote "*" #'(0 . 5) \markup { \small "8va ad lib using harmonics from here to the end" } d''8-2\1 b-1 (a-2\2) g-\plus\1 fis-1 (g-\plus)
-  | fis2-1 e4-2
+  | fis2-1 e4-2\3
   | d8-\plus (e-2) g-\plus b-1\< (d-2) d
   | d8 (g-3\!) g (d-2\>) d (b-1)\!
   | b2 g4-\plus \break
 
   | fis8-1 (e-2) e4 d4-\plus~
   | 8 e-2 g-\plus (b-1\< d-2) d
-  | d8 (g-3\!) g (d-2\>) d (b-1)\!
+  | d8 (g-3\!) g (d-2\>) d (b-1)\! \break
+
   | b4. g8-\plus\p (b-1_\markup { \tiny \italic "dolce" } g)
   | d'4.-2 g,8-\plus (d'-2 b-1)
   | g'2.-3~
