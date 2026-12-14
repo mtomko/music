@@ -24,6 +24,7 @@ mdiv = \finger "·4"
 
 \paper {
   #(set-paper-size "letter")
+  footnote-separator-markup = ##f
 }
 
 mvtI = \relative {
@@ -333,7 +334,7 @@ mvtII = \relative {
   | 8 b (a) g (fis) g (
   | fis'4) e2 \break
 
-  | \clef treble \ottava #1 \once \override Score.Footnote.annotation-line = ##f \footnote "*" #'(0 . 5) \markup { \small "8va ad lib using harmonics from here to the end" } d''8-2\1 b-1 (a-2\2) g-\plus\1 fis-1 (g-\plus)
+  | \clef treble \ottava #1 \once \override Score.Footnote.annotation-line = ##f \footnote "*" #'(0 . 5) \markup { \small "* 8va ad lib using harmonics from here to the end" } d''8-2\1 b-1 (a-2\2) g-\plus\1 fis-1 (g-\plus)
   | fis2-1 e4-2\3
   | d8-\plus (e-2) g-\plus b-1\< (d-2) d
   | d8 (g-3\!) g (d-2\>) d (b-1)\!
