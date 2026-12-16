@@ -1,1 +1,0 @@
-../../bass/solo-tuning.ly
