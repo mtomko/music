@@ -1,6 +1,6 @@
 \version "2.24.3"
 
-\include "bass/extd.ly"
+\include "bass/extd.ily"
 
 % dynamics
 crescM = \markup { \small \italic "cresc." }

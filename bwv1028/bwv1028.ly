@@ -2,7 +2,7 @@
 
 plus = \finger \markup \fontsize #6 "+"
 
-\include "bass/solo-tuning.ly"
+\include "bass/solo-tuning.ily"
 
 adagioBassNotes =
 \relative {

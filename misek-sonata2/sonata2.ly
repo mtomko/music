@@ -4,7 +4,7 @@ menoF = \markup { \tiny \italic meno \dynamic f }
 
 piuF = \markup { \tiny \italic piu \dynamic f }
 
-\include "bass/solo-tuning.ly"
+\include "bass/solo-tuning.ily"
 
 \header {
   title = "SONATA No. 2, Op. 6"

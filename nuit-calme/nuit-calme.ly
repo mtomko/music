@@ -1,6 +1,6 @@
 \version "2.24.3"
 
-\include "bass/solo-tuning.ly"
+\include "bass/solo-tuning.ily"
 
 \header {
   title = "NUIT CALME"
