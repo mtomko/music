@@ -1,0 +1,7 @@
+plus = \finger \markup \fontsize #6 "+"
+mi = \finger "-1"
+mii = \finger "-2"
+miv = \finger "-4"
+mdi = \finger "·1"
+mdii = \finger "·2"
+mdiv = \finger "·4"

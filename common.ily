@@ -1,0 +1,4 @@
+commonNotation = {
+  \numericTimeSignature
+  \romanStringNumbers
+}

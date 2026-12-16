@@ -1,14 +1,8 @@
 \version "2.26.0"
 
-\include "bass/solo-tuning.ly"
-
-plus = \finger \markup \fontsize #6 "+"
-mi = \finger "-1"
-mii = \finger "-2"
-miv = \finger "-4"
-mdi = \finger "·1"
-mdii = \finger "·2"
-mdiv = \finger "·4"
+\include "bass/solo-tuning.ily"
+\include "bass/fingering.ily"
+\include "../common.ily"
 
 \header {
   title = "Concerto for Double Bass"
@@ -18,9 +12,6 @@ mdiv = \finger "·4"
   tagline = #f
 }
 
-\layout {
-  indent = 0.0
-}
 
 \paper {
   #(set-paper-size "letter")
@@ -31,11 +22,6 @@ mvtI = \relative {
   \time 4/4
   \key e \minor
   \clef tenor
-  \numericTimeSignature
-  \romanStringNumbers
-  \set stringNumberOrientations = #'(down)
-  \override Fingering.avoid-slur = #'outside
-  \override DynamicText.font-size = #-2
 
   \tempo \markup { \small "Allegro" }
 
@@ -225,17 +211,13 @@ mvtI = \relative {
 
 mvtII = \relative {
   \time 3/4
-  \key e \minor
-  \clef treble
-  \numericTimeSignature
-  \romanStringNumbers
-  \override Fingering.avoid-slur = #'outside
-  \set stringNumberOrientations = #'(down)
-  \override DynamicText.font-size = #-2
-  \tempo \markup { \small "Andante" }
-
   \set Timing.beamExceptions = #'()
   \set Timing.beatStructure = 1,1,1
+  
+  \key e \minor
+  \clef treble
+  
+  \tempo \markup { \small "Andante" }
 
   \set Staff.ottavation = \markup { \small "8va" }
 
@@ -269,12 +251,12 @@ mvtII = \relative {
   | \compressEmptyMeasures  R2.*5\!
   | \clef bass c,16\p (b c d) e (d e f) fis (g a g)
   | \clef treble c16\<\upbow (d e f) e (f fis g) fis (g a g)
-  | \clef treble b16\! (c e8\>~16) d\upbow (c b) c (b a g)
+  | \clef treble b16\! (c e8-3\>~16) d-1\upbow (c-3 b-2) c-3 (b-2 a-1 g-\plus)
   | \clef bass a16\upbow (g f e) e (f cis d gis,\! a e f)
   | d16-2\mp\upbow (cis-1 d-1 e-4 f-1 g-4 gis-1 a-2) cis-1\< (d-2 e-1 f-2) \break
 
-  | \clef treble gis16-1\!\upbow (a-2 d8-3~8) c (b a)
-  | a16\> (gis d'-3 b-\mi gis-3) f-\plus\downbow (d-1 b-4\2 \clef bass gis-1 f-4\3 e-4 d-1)
+  | \clef treble gis16-1\!\upbow (a-2 d8-3~8) c-3 (b a)
+  | a16\> (gis d'-3 \startGroup b-\mi gis-\plus) \stopGroup f-4\downbow (d-1 b-4\2 \clef bass gis-1 f-4\3 e-4 d-1)
   | cis16\p\upbow (e g\< bes \clef tenor cis e g bes) 4 \break
 
   | e,,16\mf\<\upbow (g bes cis e) g (bes d) \! d4
@@ -348,15 +330,58 @@ mvtII = \relative {
   | d'4.-2 g,8-\plus (d'-2 b-1)
   | g'2.-3~
   | 2.~
-  | 2.\fermata \fine
+  | 2.\fermata \fine 
+  \pageBreak
 
 }
 
+mvtIII = \relative {
+  \time 4/4
+  \key e \minor
+  \clef tenor
+
+  \tempo \markup { \small "Allegro" }
+
+  \partial 4.
+  r8 r4
+  | \compressMMRests R1*3
+  | \time 2/4 R2
+  | \time 3/4 R2.
+  | \time 4/4 R1
+  | \clef tenor r4 b'4\f~8 ais c b
+  | g8 e c (ais c) b g e \break
+  | b8 e g b dis
+}
+
 \book {
-  \score {
-    \mvtI
+  \markup \column {
+  \fill-line { \larger \bold "I" }
   }
   \score {
-    \mvtII
+    \new Staff {
+      \commonNotation
+      \mvtI
+    }
+    \include "../common-score.ily"
+  }
+  \markup \column {
+  \fill-line { \larger \bold "II" }
+  }
+  \score {
+    \new Staff {
+      \commonNotation
+      \mvtII
+    }
+    \include "../common-score.ily"
+  }
+  \markup \column {
+  \fill-line { \larger \bold "III" }
+  }
+  \score {
+    \new Staff {
+      \commonNotation
+      \mvtIII
+    }
+    \include "../common-score.ily"
   }
 }

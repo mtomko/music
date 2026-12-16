@@ -1,5 +1,3 @@
-\version "2.24.3"
-
 extD =
 \markup {
   \italic \tiny "C ext."
