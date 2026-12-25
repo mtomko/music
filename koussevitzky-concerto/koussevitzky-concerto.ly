@@ -22,6 +22,8 @@ mvtI = \relative {
   \time 4/4
   \key e \minor
   \clef tenor
+  \defaultTimeSignature
+  \set Staff.ottavation = \markup { \small "8" }
 
   \tempo \markup { \small "Allegro" }
 
@@ -69,8 +71,8 @@ mvtI = \relative {
   | 4 4\downbow a-1\upbow (b-3)
   | a4.-1 (g8-1) g2
   | b4-1\f (d2-3) d8 (cis8-3)
-  | cis4 (b-1) \once \override Hairpin.to-barline = ##f \once \override Hairpin.shorten-pair = #'(0 . 3.0) b2~\<
-  | 4 e-3\! d-1 (cis-3) \break
+  | cis4 (b-1) \once \override Hairpin.to-barline = ##f b2~\<
+  | 4 e-3 d-1 (cis-3\!) \break
 
   | cis4 (b-1) b2~
   | b4 c-2 b-1 (a-3)
@@ -234,7 +236,7 @@ mvtII = \relative {
 
   \tempo \markup { \small "Andante" }
 
-  \set Staff.ottavation = \markup { \small "8va" }
+  \set Staff.ottavation = \markup { \small "8" }
 
   \compressMMRests R2.*3
   d'8-1\mf (e-4) g-\plus b-3 (d-1) 8
@@ -354,7 +356,7 @@ mvtIII = \relative {
   \time 4/4
   \key e \minor
   \clef tenor
-
+  \defaultTimeSignature
   \tempo \markup { \small "Allegro" }
 
   \override DynamicTextSpanner.bound-details.left.text = \markup { \tiny \italic "cresc." }
@@ -366,8 +368,8 @@ mvtIII = \relative {
   | \time 2/4 R2
   | \time 3/4 R2.
   | \time 4/4 R1
-  | \clef tenor r4 b'4\f~8 ais \once \slurDashed c (b)
-  | g8 e c (ais \clef bass c) \once \slurDashed b (g) e \break
+  | \clef tenor r4 b'4\f~8 ais \once \slurDashed c (b) \break
+  | g8 e c (ais \clef bass c) \once \slurDashed b (g) e 
   | b8 (e) g b \clef tenor dis (e) g b
   | b2 fis4 r
   | \compressMMRests R1*3
