@@ -44,8 +44,7 @@ mvtI = \relative {
   \new Voice {
     \voiceTwo
     R1 |
-    r4 \tieUp b,4\f^2~ b8 ais^1
-    \once \slurDashed \once \slurUp \once \omit Accidental c^3 (b^2)
+    r4 \tieUp b,4\f^2~ b8 ais^1 \once \slurDashed \once \slurUp \once \omit Accidental c^3 (b^2)
   }
 >>
   | g8-\plus e-4 c-4 (ais-1 \clef bass c) \once \slurDashed  b-2 (g-0) e-1 \break
@@ -55,8 +54,23 @@ mvtI = \relative {
   | \compressMMRests R1*3
   | \time 2/4 R2
   | \time 3/4 R2.
-  | \time 4/4 R1
-  | r4 c'-2\f~ 8 b-1 d-3 c-1 \break
+  | \time 4/4 
+<<
+  \new CueVoice {
+    \voiceOne
+    \ottava #1
+    <dis dis'>8 <e e'> <f f'> <fis fis'>
+    <g g'> <gis gis'> <a a'> <ais ais'> |
+    <c e b' d>8 r8
+    \ottava #0
+  }
+
+  \new Voice {
+    \voiceTwo
+    R1 |
+    r4 \tieUp c\f^2~ 8 b^1 d^3 c^1 \break
+  }
+>>
 
   | b8-3 a-1 g-1 fis-\plus (a-3) g-1 e-4 (c-4)
   | c8-4\> (b-2 ais-1 b-2) c-1 (cis-2 d-1 dis-2) \!
