@@ -29,8 +29,23 @@ mvtI = \relative {
   | \compressMMRests R1*3
   | \time 2/4 R2
   | \time 3/4 R2.
-  | \time 4/4 R1
-  | r4 b'4\f-2~ 8 ais-1 \once \slurDashed c-3 (b-2)
+  | \time 4/4
+<<
+  \new CueVoice {
+    \voiceOne
+    \cueClef "treble"
+    \ottava #1 <c''' c'>8 <eis, eis'> <fis fis'> <g g'>
+    <a a'> <ais ais'> <b b'> <bis bis'> |
+    <cis fis a cis>8 r8 \ottava #0 \cueClefUnset
+  }
+
+  \new Voice {
+    \voiceTwo
+    R1 |
+    r4 \tieUp b,4\f^2~ b8 ais^1
+    \once \slurDashed \once \slurUp \once \omit Accidental c^3 (b^2)
+  }
+>>
   | g8-\plus e-4 c-4 (ais-1 \clef bass c) \once \slurDashed  b-2 (g-0) e-1 \break
 
   | b8-1 (e-1) g-0 b-4 \clef tenor dis-2 (e-4) g-\plus b-2
