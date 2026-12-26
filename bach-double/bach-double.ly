@@ -43,7 +43,7 @@ mvtI = \relative {
   | d16 e f g a8 d cis [a e g]
   | fis8 d c'!4~8 [b16\downbow a b8 g] \break 
 
-  | e8 [g bis d,] cis [a' d, g]
+  | e8 [g bes d,] cis [a' d, g]
   | f4 e d16 cis d e f!-2 g a b!
   | cis-4 b-1 a-\mi b-4 cis-\mii a-4\2 b-1 cis-2 d2-4~\break 
 
@@ -56,8 +56,8 @@ mvtI = \relative {
   | 16 f! e f g a bes g a bes a g f e d cis \break 
 
   | d8 [bes g a] d,4 r
-  | d'8\p r a r d r r4 
-  | g,8\downbow r d' r g r r4 
+  | d'8\p r a r d, r r4 
+  | g8\downbow r d' r g r r4 
   | c8 r f, r bes r e, r \break 
 
   | a8r d, r a' [e cis a]
@@ -73,7 +73,7 @@ mvtI = \relative {
 
   | f8 r r d b [b'16 c] d8\upbow b\upbow 
   | e,8 r r cis a [a'16 b] cis8\upbow a\upbow 
-  | d,8 r r d' c r r c, 
+  | d,8 r r d' c! r r c, 
   | f8 r r f, e r r4 \break
 
   | a'8 r e r a, r r4 
@@ -104,7 +104,22 @@ mvtI = \relative {
   | g8 r r4 r2 
   | r8 g\p [fis d] g, g'16 a bes8\upbow b\upbow 
   | c8 r8 r4 r2 \break
-  
+
+  | r8 c,8 [b g] c, c'16 d ees8\upbow c\upbow 
+  | f8 r r f, bes r r bes16\downbow c 
+  | d8 r r d, g r r e \break 
+
+  | a8 r r a d r r d16\downbow ees 
+  | f8 r r f, bes r r bes'16\downbow a
+  | g8 r r e f r r d \break 
+
+  | e8 r r a, d [a d, f]
+  | g8 r r4 c8 [g e c] 
+  | f8 r r4 bes8 [f' d bes] \break 
+
+  | ees8 [ g e c] f [a fis d] 
+  | g8 r r g, a r r a'
+  | bes8 r r g e [e,16 f g8\upbow e\upbow] \break
 
 }
 
