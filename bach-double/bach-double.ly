@@ -14,7 +14,7 @@
 
 
 \paper {
-  #(set-paper-size "a4")
+  #(set-paper-size "letter")
   footnote-separator-markup = ##f
 }
 
@@ -23,7 +23,7 @@ mvtI = \relative {
   \key c \major
   \clef bass
   \defaultTimeSignature
-  \set Timing.baseMoment = #(ly:make-moment 1/4)
+  \set Timing.beatBase = #1/4
   \set Timing.beamExceptions = #'()
   \set Timing.beatStructure = 1,1,1,1
 
@@ -33,122 +33,128 @@ mvtI = \relative {
   | d16 c!-2 d e d c b a g2~
   | 2~8 [f16\downbow e] f8 bes \break
 
-  | a8 [g a a] d, [d' c b] 
-  | a [a' g f] e16 d e f e d c b 
-  | a16-0 gis-4 a-0 b-1 a-0 g-2 f-\mii e-1 d-0 cis'-\miv d e d c!-2 b a \break 
+  | a8 [g a a] d, [d' c b]
+  | a [a' g f] e16 d e f e d c b
+  | a16-0 gis-4 a-0 b-1 a-0 g-2 f-\mii e-1 d-0 cis'-\miv d e d c!-2 b a \break
 
   | gis4\downbow r8 d'8\upbow~8 [c16 b c8 f]
-  | e [d e e,] a4 r 
-  | R1 
+  | e [d e e,] a4 r
+  | R1
   | d16 e f g a8 d cis [a e g]
-  | fis8 d c'!4~8 [b16\downbow a b8 g] \break 
+  | fis8 d c'!4~8 [b16\downbow a b8 g] \break
 
   | e8 [g bes d,] cis [a' d, g]
   | f4 e d16 cis d e f!-2 g a b!
-  | cis-4 b-1 a-\mi b-4 cis-\mii a-4\2 b-1 cis-2 d2-4~\break 
+  | cis-4 b-1 a-\mi b-4 cis-\mii a-4\2 b-1 cis-2 d2-4~\break
 
   | d16 c! b a b g a b c2~
-  | 16 bes a bes c d ees c d ees d c bes!-2 a g fis 
-  | g f e d cis a d c bes d cis d e f g e \break 
+  | 16 bes a bes c d ees c d ees d c bes!-2 a g fis
+  | g f e d cis a d c bes d cis d e f g e \break
 
   | f e d e f-2 e-1 f-2 g-\mi a2-4~
   | 16 g fis e fis d e fis g2~
-  | 16 f! e f g a bes g a bes a g f e d cis \break 
+  | 16 f! e f g a bes g a bes a g f e d cis \break
 
   | d8 [bes g a] d,4 r
-  | d'8\p r a r d, r r4 
-  | g8\downbow r d' r g r r4 
-  | c8 r f, r bes r e, r \break 
-
-  | a8r d, r a' [e cis a]
-  | d8 r a r d, r r4 
-  | g8 r d' r g r r4 
+  | d'8\p r a r d, r r4
+  | g8\downbow r d' r g r r4
   | c8 r f, r bes r e, r \break
 
-  | a8 r d, r a' [e cis a] 
+  | a8r d, r a' [e cis a]
+  | d8 r a r d, r r4
+  | g8 r d' r g r r4
+  | c8 r f, r bes r e, r \break
+
+  | a8 r d, r a' [e cis a]
   | d8 r r4 g8 [d b g]
   | c8 r r4 f8 [c f, a]
   | bes8 [d b g] c [e cis a]
-  | d8 r r d, e r r e' \break 
+  | d8 r r d, e r r e' \break
 
-  | f8 r r d b [b'16 c] d8\upbow b\upbow 
-  | e,8 r r cis a [a'16 b] cis8\upbow a\upbow 
-  | d,8 r r d' c! r r c, 
+  | f8 r r d b [b'16 c] d8\upbow b\upbow
+  | e,8 r r cis a [a'16 b] cis8\upbow a\upbow
+  | d,8 r r d' c! r r c,
   | f8 r r f, e r r4 \break
 
-  | a'8 r e r a, r r4 
-  | d8\downbow r a r d, r r4 
+  | a'8 r e r a, r r4
+  | d8\downbow r a r d, r r4
   | g8 r c r f r b, r
-  | e8 r a,r e' [b gis e] 
-  | a8 r e' r a r r4 \break 
+  | e8 r a,r e' [b gis e]
+  | a8 r e' r a r r4 \break
 
-  | d,8 r a r d, r r4 
+  | d,8 r a r d, r r4
   | g'8 r c, r f r b, r
-  | e8 r a, r e' [e, gis e] 
-  | a8\f [a' g f] e16 d e f e d cis b \break 
+  | e8 r a, r e' [e, gis e]
+  | a8\f [a' g f] e16 d e f e d cis b \break
 
-  | a16 gis a b a g fis e d cis' d e d c b a 
-  | gis4 r8 d'8~\upbow8 c16 b c8 f 
-  | e8 [d e e,] a [a' gis e] a8 r r4 r2 \break 
+  | a16 gis a b a g fis e d cis' d e d c b a
+  | gis4 r8 d'8~\upbow8 c16 b c8 f
+  | e8 [d e e,] a [a' gis e] a8 r r4 r2 \break
 
-  | r8 a\upbow\p [gis e] a, a'16 b c8\upbow cis8\upbow 
-  | d8 r r4 r2 
-  | r8 d [cis a] d [d, f d] 
-  | a'4 r4 r2 \break 
+  | r8 a\upbow\p [gis e] a, a'16 b c8\upbow cis8\upbow
+  | d8 r r4 r2
+  | r8 d [cis a] d [d, f d]
+  | a'4 r4 r2 \break
 
   | g,16\f a bes c d8 g  fis [d a c]
   | b8 g f'4. e16 [d e8\upbow c\upbow]
   | a8 [c ees g,] fis [d' g, ees']\break
 
   | d8 [c d d,] g [bes' fis d]
-  | g8 r r4 r2 
-  | r8 g\p [fis d] g, g'16 a bes8\upbow b\upbow 
+  | g8 r r4 r2
+  | r8 g\p [fis d] g, g'16 a bes8\upbow b\upbow
   | c8 r8 r4 r2 \break
 
-  | r8 c,8 [b g] c, c'16 d ees8\upbow c\upbow 
-  | f8 r r f, bes r r bes16\downbow c 
-  | d8 r r d, g r r e \break 
+  | r8 c,8 [b g] c, c'16 d ees8\upbow c\upbow
+  | f8 r r f, bes r r bes16\downbow c
+  | d8 r r d, g r r e \break
 
-  | a8 r r a d r r d16\downbow ees 
+  | a8 r r a d r r d16\downbow ees
   | f8 r r f, bes r r bes'16\downbow a
-  | g8 r r e f r r d \break 
+  | g8 r r e f r r d \break
 
   | e8 r r a, d [a d, f]
-  | g8 r r4 c8 [g e c] 
-  | f8 r r4 bes8 [f' d bes] \break 
+  | g8 r r4 c8 [g e c]
+  | f8 r r4 bes8 [f' d bes] \break
 
-  | ees8 [ g e c] f [a fis d] 
+  | ees8 [ g e c] f [a fis d]
   | g8 r r g, a r r a'
   | bes8 r r g e [e,16 f g8\upbow e\upbow] \break
 
-  | a8 r r fis' d [d,16 e fis8\upbow d\upbow] 
+  | a8 r r fis' d [d,16 e fis8\upbow d\upbow]
   | g8 r r g' f! r r f,!
-  | bes8 r r bes' a r r4 \break 
+  | bes8 r r bes' a r r4 \break
 
-  | d,8 r a r d, r r4 
-  | g8 r d' r g r r4 
+  | d,8 r a r d, r r4
+  | g8 r d' r g r r4
   | c8 r f, r bes r e, r \break
 
-  | a8 r d, r  a' [e cis a] 
-  | d8 r a r d, r r4 
-  | g8\downbow r d' r g r r4 \break 
+  | a8 r d, r  a' [e cis a]
+  | d8 r a r d, r r4
+  | g8\downbow r d' r g r r4 \break
 
-  | c,8 r f r bes, r e r 
-  | a,8 r d r a' [a, cis a] 
-  | d16\f cis d e f e f g a g a bes a g fis e \break 
+  | c,8 r f r bes, r e r
+  | a,8 r d r a' [a, cis a]
+  | d16\f cis d e f e f g a g a bes a g fis e \break
 
-  | d16 c d ees d c bes a g fis g a g f e d 
+  | d16 c d ees d c bes a g fis g a g f e d
   | cis4 r8 g''\upbow~g8 f16 e f8 bes
   | a8 [g a a,] d,2\fermata \fine
 
 }
 
 \book {
-  \score {
-    \new Staff {
-      \commonNotation
-      \mvtI
+  \bookpart {
+    \paper {
+      page-count = 2
     }
-    \include "../common-score.ily"
+
+    \score {
+      \new Staff {
+        \commonNotation
+        \mvtI
+      }
+      \include "../common-score.ily"
+    }
   }
 }
