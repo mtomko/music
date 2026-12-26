@@ -45,7 +45,7 @@ mvtI = \relative {
 
   | e8 [g bes d,] cis [a' d, g]
   | f4 e d16 cis d e f!-2 g a b!
-  | cis-4 b-1 a-\mi b-4 cis-\mii a-4\2 b-1 cis-2 d2-4~\break
+  | cis-4 b-1 a-\mi b-4 cis-\mii a-4\2 b-1\1 cis-2 d2-4~\break
 
   | d16 c! b a b g a b c2~
   | 16 bes a bes c d ees c d ees d c bes!-2 a g fis
@@ -143,16 +143,135 @@ mvtI = \relative {
 
 }
 
+pocoP = #(make-dynamic-script
+  #{ \markup { \normal-text \italic "poco" \dynamic p } #})
+
+mvtII = \relative {
+  \time 12/8
+  \key d \minor
+  \clef bass
+
+  \tempo \markup { \small "2. Largo ma non tanto" } 
+  f4\downbow\pocoP (f,8\tenuto\downbow) g4\upbow (g'8\upbow) a4\downbow (a,8\downbow) bes4\upbow (bes'8\upbow)
+  | bes4 (a8) g4 (c8) f,4 (a8) d,4 (g8)
+  | c,4 (c,8) d4 (d'8) e4 (e,8) f4 (f'8) \break 
+
+  | f4^\markup { \tiny "(sim.)" } e8 d4 g8 c,4 bes8 a4 f8 
+  | bes4 a8 g4 e8 a4 g8 f4 d8 
+  | g4 f8 e4 c8 f4 bes8 e,4 a8 
+  | d4 d,8 e4 e'8 f4 f,8 g4 g'8 \break 
+
+  | g4 f8 e4 a8 d,4 d'8 fis,4 d8 
+  | g4 ees'8 g,4 ees8 a4 f'8 a,4 f8 
+  | bes4 bes,8 c4 c'8 d4 d,8 ees4 ees'8 
+  | ees4 d8 c4 f,8 bes4 d8 g,4 c8 \break 
+
+  | f,4 f,8 g4 g'8 a4 a,8 bes4 bes'8 
+  | bes4 a8 g4 c,8 f4 g8 a4 f8 
+  | bes4 a8 g4 e8 a4 g8 f4 d8 
+  | g4 f8 e4 c8 f4 d8 c4 c,8 \break 
+
+  | f4 f'8\pp f4 f,8 f4 f'8 f4 f,8 
+  | f4 r8 f'4\pocoP r8 f,4 r8 f'4 r8 
+  | f,4 r8 f'4 r8 f,8 g a d,4 g8 \break 
+
+  | c4 (d8\tenuto\downbow) e4\upbow (c8\upbow) f4^\markup { \tiny "(sim)."} e8 d4 b8
+  | e4 d8 c4 a8 d4 c8 b4 g8 
+  | c4 c'8\pp c4 c,8 c4 c'8 c4 c,8 
+  | c4 r8 c'4\pocoP r8 c,4 r8 c'4 r8 \break
+
+  | c,4 r8 c'4 r8 c, d e a,4 d8
+  | g,8 g' f e4 c'8 d,4 b'8 c,4 c'8
+  | g4 g,8 gis4 e8 a4 f'8 a,4 f8 
+  | b4 g'8 b,4 g8 c c' bes! a4 f'8 \break 
+
+  | g,4 e'8 f,4 f'8 c4 c,8 cis4 a8 
+  | d4 bes'8  d,4 bes8 e4 c'8 e,4 c8
+  | f8 (8 8) ees (8 8) d4\downbow d,8\downbow d4\upbow d'8\upbow 
+  | g8 (8 8) f (8 8) e4 e,8 e4 e'8 \break
+
+  | a4 a,8 b4 b'8 c4 c,8 d4 d'8 
+  | d4 c8 b4 e,8 a4 f8 e4 a,8 
+  | d4 d,8 e4 e'8 f4 f,8 g4 g'8 
+  | g4 f8 e4 a,8 d4 d,8 d4 d'8 \break 
+
+  | d4 d,8 d4 d'8 d4 d'8 fis,4 d8 
+  | g4 ees'8 g,4 ees8 a4 f'8 a,4 f8 
+  | bes4 r8 bes,4 r8 bes'4 r8 bes,4 r8 
+  | bes'4 r8 bes,4 r8 bes'8 (8 8) aes (8 8) \break 
+
+  | g4 g,8 g4 g'8 c (8 8) bes (8 8) 
+  | a4 a,8 a4 a'8 d4 d,8 e4 c8 
+  | f4 f,8 g4 g'8 a4 a,8 bes4 bes'8 
+  | bes4 a8 g4 c8 f,4 a8 d,4 g8 \break
+
+  | c,4 c,8 d4 d'8 e4 e,8f4 f'8 
+  | f4 e8 d4 g8 c,4 bes8 a4 f8 
+  | b4 a8 g4 e8 a4 g8 f4 d8 
+  | g4 f8 e4 c8 f4 f'8 f4 f,8 \break
+
+  | f4 f'8 f4 f,8 f4 f'8\pp a4 f8 
+  | bes4 a8 g4 e8 a4 g8 f4 d8 
+  | g4 f8 e4 c8 f4\downbow e8\upbow c4\f\downbow c,8\upbow
+  | f4.\downbow r4. r2. \fine
+}
+
 \book {
   \bookpart {
     \paper {
       page-count = 2
+      oddHeaderMarkup = \markup {
+        \fill-line {
+          ""
+          \if \should-print-page-number \fromproperty #'page:page-number-string
+        }
+      }
+      evenHeaderMarkup = \markup {
+        \fill-line {
+          \if \should-print-page-number \fromproperty #'page:page-number-string
+          ""
+        }
+      }
     }
 
     \score {
       \new Staff {
         \commonNotation
         \mvtI
+      }
+      \include "../common-score.ily"
+    }
+  }
+
+  \bookpart {
+    \header {
+      title = ##f
+      subtitle = ##f
+      poet = ##f
+      composer = ##f
+      instrument = ##f
+      opus = ##f
+    }
+    \paper {
+      page-count = 1
+      oddHeaderMarkup = \markup {
+        \fill-line {
+          ""
+          \if \should-print-page-number \fromproperty #'page:page-number-string
+        }
+      }
+      evenHeaderMarkup = \markup {
+        \fill-line {
+          \if \should-print-page-number \fromproperty #'page:page-number-string
+          ""
+        }
+      }
+    }
+
+    \score {
+      \new Staff {
+        \commonNotation
+        \mvtII
       }
       \include "../common-score.ily"
     }
