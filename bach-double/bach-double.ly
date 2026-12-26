@@ -4,9 +4,11 @@
 \include "../common.ily"
 
 \header {
-  title = "Concerto in d-Moll"
+  title = "Konzert d-Moll"
   subtitle = \markup { \small "für zwei Violinen, Streicher, und Basso continuo" }
-  composer = "J. S. Bach"
+  instrument = \markup { \tiny "BWV 1043" }
+  composer = \markup { \small "Johann Sebastian Bach" }
+  poet = \markup { \small \underline "Violoncello e Basso" }
   tagline = #f
 }
 
@@ -25,11 +27,11 @@ mvtI = \relative {
   \set Timing.beamExceptions = #'()
   \set Timing.beatStructure = 1,1,1,1
 
-  \tempo \markup { \small "Vivace" }
+  \tempo \markup { \small "1. Vivace" }
 
   d8 [d' c bes] a16 g a bes a g f e
   | d16 c!-2 d e d c b a g2~
-  | 2~8 [f16 e] f8 bes \break
+  | 2~8 [f16\downbow e] f8 bes \break
 
   | a8 [g a a] d, [d' c b] 
   | a [a' g f] e16 d e f e d c b 
@@ -63,14 +65,50 @@ mvtI = \relative {
   | g8 r d' r g r r4 
   | c8 r f, r bes r e, r \break
 
-  |
+  | a8 r d, r a' [e cis a] 
+  | d8 r r4 g8 [d b g]
+  | c8 r r4 f8 [c f, a]
+  | bes8 [d b g] c [e cis a]
+  | d8 r r d, e r r e' \break 
+
+  | f8 r r d b [b'16 c] d8\upbow b\upbow 
+  | e,8 r r cis a [a'16 b] cis8\upbow a\upbow 
+  | d,8 r r d' c r r c, 
+  | f8 r r f, e r r4 \break
+
+  | a'8 r e r a, r r4 
+  | d8\downbow r a r d, r r4 
+  | g8 r c r f r b, r
+  | e8 r a,r e' [b gis e] 
+  | a8 r e' r a r r4 \break 
+
+  | d,8 r a r d, r r4 
+  | g'8 r c, r f r b, r
+  | e8 r a, r e' [e, gis e] 
+  | a8\f [a' g f] e16 d e f e d cis b \break 
+
+  | a16 gis a b a g fis e d cis' d e d c b a 
+  | gis4 r8 d'8~\upbow8 c16 b c8 f 
+  | e8 [d e e,] a [a' gis e] a8 r r4 r2 \break 
+
+  | r8 a\upbow\p [gis e] a, a'16 b c8\upbow cis8\upbow 
+  | d8 r r4 r2 
+  | r8 d [cis a] d [d, f d] 
+  | a'4 r4 r2 \break 
+
+  | g,16\f a bes c d8 g  fis [d a c]
+  | b8 g f'4. e16 [d e8\upbow c\upbow]
+  | a8 [c ees g,] fis [d' g, ees']\break
+
+  | d8 [c d d,] g [bes' fis d]
+  | g8 r r4 r2 
+  | r8 g\p [fis d] g, g'16 a bes8\upbow b\upbow 
+  | c8 r8 r4 r2 \break
+  
 
 }
 
 \book {
-  \markup \column {
-    \fill-line { \larger \bold "I" }
-  }
   \score {
     \new Staff {
       \commonNotation
