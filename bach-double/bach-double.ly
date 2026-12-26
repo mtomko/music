@@ -14,7 +14,7 @@
 
 
 \paper {
-  #(set-paper-size "letter")
+  #(set-paper-size "a4")
   footnote-separator-markup = ##f
 }
 
@@ -120,6 +120,26 @@ mvtI = \relative {
   | ees8 [ g e c] f [a fis d] 
   | g8 r r g, a r r a'
   | bes8 r r g e [e,16 f g8\upbow e\upbow] \break
+
+  | a8 r r fis' d [d,16 e fis8\upbow d\upbow] 
+  | g8 r r g' f! r r f,!
+  | bes8 r r bes' a r r4 \break 
+
+  | d,8 r a r d, r r4 
+  | g8 r d' r g r r4 
+  | c8 r f, r bes r e, r \break
+
+  | a8 r d, r  a' [e cis a] 
+  | d8 r a r d, r r4 
+  | g8\downbow r d' r g r r4 \break 
+
+  | c,8 r f r bes, r e r 
+  | a,8 r d r a' [a, cis a] 
+  | d16\f cis d e f e f g a g a bes a g fis e \break 
+
+  | d16 c d ees d c bes a g fis g a g f e d 
+  | cis4 r8 g''\upbow~g8 f16 e f8 bes
+  | a8 [g a a,] d,2\fermata \fine
 
 }
 
