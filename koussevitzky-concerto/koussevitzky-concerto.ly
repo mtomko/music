@@ -31,6 +31,7 @@ mvtI = \relative {
   | \compressMMRests R1*3
   | \time 2/4 R2
   | \time 3/4 R2.
+  | \time 4/4 R1 
   | r4 b'4\f^2~ b8 ais^1 \once \slurDashed c^3 (b^2)
   | g8-\plus e-4 c-4 (ais-1 \clef bass c) \once \slurDashed  b-2 (g-0) e-1 \break
 
@@ -45,7 +46,7 @@ mvtI = \relative {
   | b8-3 a-1 g-1 fis-\plus (a-3) g-1 e-4 (c-4)
   | c8-4\> (b-2 ais-1 b-2) c-1 (cis-2 d-1 dis-2) \!
   | \tempo \markup { \small "Alla breve" } e2. r4
-  | \clef treble e2.\p \tuplet 3/2 { e8-\tweak extra-offset #'(0 . 0.50)-\plus (fis-\tweak extra-offset #'(0 . 1.1)-1 g-\tweak extra-offset #'(0 . 1.2)-2) }
+  | e2.\p \tuplet 3/2 { e8-\tweak extra-offset #'(0 . 0.50)-\plus (fis-\tweak extra-offset #'(0 . 1.1)-1 g-\tweak extra-offset #'(0 . 1.2)-2) }
   | fis4. (e8-1) e2~
   | e4\tenuto e\downbow fis\upbow (g)
   | fis4. (e8) e2-3\2 \break
@@ -54,7 +55,7 @@ mvtI = \relative {
   | a4. (g8) g2~
   | 4 4\downbow a-1\upbow (b-3)
   | a4.-1 (g8-1) g2
-  | b4-1\f (d2-3) d8 (cis8-3)
+  | \clef treble b4-1\f (d2-3) d8 (cis8-3)
   | cis4 (b-1) \once \override Hairpin.to-barline = ##f b2~\<
   | 4 e-3 d-1 (cis-3\!) \break
 
