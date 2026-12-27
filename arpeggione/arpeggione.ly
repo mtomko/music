@@ -1,6 +1,8 @@
-\version "2.24.3"
+\version "2.26.0"
 
 \include "bass/extd.ily"
+\include "bass/fingering.ily"
+\include "../common.ily"
 
 % dynamics
 crescM = \markup { \small \italic "cresc." }
@@ -9,14 +11,6 @@ decrescM = \markup { \small \italic "decresc." }
 
 rit = \markup { \small \italic "rit." }
 atempo = \markup { \small \italic "a tempo" }
-
-% fingerings
-plus = \finger \markup \fontsize #4 "+"
-mplus = \finger \markup \fontsize #4 "-+"
-mi = \finger "-1"
-mii = \finger "-2"
-miii = \finger "-3"
-miv = \finger "-4"
 
 % other
 
@@ -1061,7 +1055,11 @@ mvtIII = \relative {
     \header {
       piece = "I."
     }
-    \mvtI
+    \new Staff {
+      \commonNotation
+      \mvtI
+    }
+    \include "../common-score.ily"
   }
 
   \pageBreak
@@ -1070,14 +1068,22 @@ mvtIII = \relative {
     \header {
       piece = "II."
     }
-    \mvtII
+    \new Staff {
+      \commonNotation
+      \mvtII
+    }
+    \include "../common-score.ily"
   }
 
   \score {
     \header {
       piece = "III."
     }
-    \mvtIII
+    \new Staff {
+      \commonNotation
+      \mvtIII
+    }
+    \include "../common-score.ily"
   }
 
 }

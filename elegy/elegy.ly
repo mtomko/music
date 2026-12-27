@@ -1,12 +1,13 @@
-\version "2.24.3"
+\version "2.26.0"
 
+\include "bass/fingering.ily"
 \include "bass/solo-tuning.ily"
+\include "../common.ily"
 
 \header {
   title = "Elegia no. 1 in re"
   composer = "Giovanni Bottesini (1821-1889)"
   meter = \soloTuning
-  copyright = \markup { \tiny \italic "Engraving Ⓒ Mark Tomko, 2025" }
   tagline = #f
 }
 
@@ -14,14 +15,14 @@
   #(set-paper-size "a4")
 }
 
-plus = \finger \markup \fontsize #6 "+"
-
 solonotes = \relative {
   \autoBreaksOff
   \tempo "Andante sostenuto"
   \time 12/8
   \clef treble
   \key c \major
+  \set Staff.ottavation = \markup { \small "8" }
+
   \compressMMRests R4.*8
   % line 1
   \once \override TextScript.X-offset = 2
@@ -77,10 +78,10 @@ solonotes = \relative {
 \book {
   \score {
     \new Staff {
-      \romanStringNumbers
-      \set stringNumberOrientations = #'(down)
+      \commonNotation
       \solonotes
     }
+    \include "../common-score.ily"
   }
 }
 
@@ -90,11 +91,14 @@ solonotes = \relative {
     \new Staff {
       \omit Fingering
       \override Voice.StringNumber.stencil = ##f
-      \set scriptDefinitions = #(cons*
-                                 `(upbow . ,(acons 'stencil #f (assoc-get 'upbow default-script-alist)))
-                                 `(downbow . ,(acons 'stencil #f (assoc-get 'downbow default-script-alist)))
-                                 default-script-alist)
+      \set scriptDefinitions =
+      #(cons*
+        `(upbow . ,(acons 'stencil #f (assoc-get 'upbow default-script-alist)))
+        `(downbow . ,(acons 'stencil #f (assoc-get 'downbow default-script-alist)))
+        default-script-alist)
+      \commonNotation  
       \solonotes
     }
+    \include "../common-score.ily"
   }
 }
