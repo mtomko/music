@@ -41,7 +41,7 @@ mvtI = \relative {
   | e [d e e,] a4 r
   | R1
   | d16 e f g a8 d cis [a e g]
-  | fis8 d c'!4~8 [b16\downbow a b8 g] \break
+  | fis8 d c'!4~8 [b16\upbow a b8\upbow g\upbow] \break
 
   | e8 [g bes d,] cis [a' d, g]
   | f4 e d16 cis d e f!-2 g a b!
@@ -97,7 +97,7 @@ mvtI = \relative {
   | a'4 r4 r2 \break
 
   | g,16\f a bes c d8 g  fis [d a c]
-  | b8 g f'4. e16 [d e8\upbow c\upbow]
+  | b8 g f'4. e16\upbow [d e8\upbow c\upbow]
   | a8 [c ees g,] fis [d' g, ees']\break
 
   | d8 [c d d,] g [bes' fis d]
