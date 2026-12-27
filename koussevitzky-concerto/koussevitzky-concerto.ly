@@ -12,7 +12,6 @@
   tagline = #f
 }
 
-
 \paper {
   #(set-paper-size "letter")
   footnote-separator-markup = ##f
